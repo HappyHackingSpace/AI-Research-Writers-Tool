@@ -1,5 +1,7 @@
 # AI Research Writers Tool
 
+English · [Kurmancî](README.kmr.md)
+
 This project is an AI-powered technical article generator that uses ArXiv papers as its knowledge base. The system consists of two main components:
 
 1. **arxivdatabase.py**: A script to fetch and store ArXiv papers in a vector database
