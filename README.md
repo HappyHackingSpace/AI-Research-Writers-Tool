@@ -97,6 +97,10 @@ You can modify the following parameters in the scripts:
 - Generating articles for very niche topics may result in less relevant content
 - The quality of generated articles depends on the availability of relevant papers in the database
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=HappyHackingSpace/AI-Research-Writers-Tool&type=Date)](https://star-history.com/#HappyHackingSpace/AI-Research-Writers-Tool&Date)
+
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
