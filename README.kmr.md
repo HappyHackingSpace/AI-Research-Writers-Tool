@@ -26,7 +26,7 @@ Ev proje çêkerekî gotarên teknîkî ye ku bi AI dixebite û gotarên ArXivê
 1. Depoyê clone bike:
 ```bash
 git clone https://github.com/HappyHackingSpace/AI-Research-Writers-Tool.git
-cd arxiv-research-tool
+cd AI-Research-Writers-Tool
 ```
 
 2. Girêdayiyan saz bike:
